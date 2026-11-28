@@ -118,9 +118,9 @@ body {
   height: 80vh;
   width:auto;
   background-image: url('../assets/BossAI.gif');
-  background-size: cover;
+  background-size: contain;
   background-position: center;
-  display: block;
+  display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
