@@ -115,7 +115,7 @@ body {
   color: white;
 }
 .boss_visuals {
-  height: 100vh;
+  height: 80vh;
   background-image: url('../assets/BossAI.gif');
   background-size: cover;
   background-position: center;
