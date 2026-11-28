@@ -116,10 +116,11 @@ body {
 }
 .boss_visuals {
   height: 80vh;
+  width:auto;
   background-image: url('../assets/BossAI.gif');
   background-size: cover;
   background-position: center;
-  display: flex;
+  display: block;
   flex-direction: column;
   justify-content: center;
   align-items: center;
