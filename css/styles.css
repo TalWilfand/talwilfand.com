@@ -141,7 +141,8 @@ body {
 .pathfinding_gif {
   height: 100vh;
   background-image: url('../assets/pathfinding.gif');
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
   background-position: center;
   display: flex;
   flex-direction: column;
@@ -152,7 +153,8 @@ body {
 .unreal_stealth_gif {
   height: 100vh;
   background-image: url('../assets/unreal.gif');
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
   background-position: center;
   display: flex;
   flex-direction: column;
@@ -163,7 +165,8 @@ body {
 .procedural_gen_gif {
   height: 100vh;
   background-image: url('../assets/procedural_gif.gif');
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
   background-position: center;
   display: flex;
   flex-direction: column;
@@ -174,7 +177,8 @@ body {
 .automatic_sim {
   height: 100vh;
   background-image: url('../assets/automatic_sim.gif');
-  background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
   background-position: center;
   display: flex;
   flex-direction: column;
