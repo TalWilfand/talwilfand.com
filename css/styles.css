@@ -114,11 +114,17 @@ body {
   align-items: center;
   color: white;
 }
+.portfolio-heading {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
 .boss_visuals {
   height: 80vh;
   width:auto;
   background-image: url('../assets/BossAI.gif');
   background-size: contain;
+    background-repeat: no-repeat;
   background-position: center;
   display: flex;
   flex-direction: column;
