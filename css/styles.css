@@ -106,7 +106,9 @@ body {
 .hero {
   height: 70vh;
   background-image: url('../assets/krillmove.gif');
-  background-size: cover;
+  background-size: contain;
+      background-repeat: no-repeat;
+
   background-position: center;
   display: flex;
   flex-direction: column;
