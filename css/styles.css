@@ -356,7 +356,7 @@ sub {
     margin: 0 auto;
     background-color: rgba(208, 231, 255, 0.90);
     padding-top: 40px;
-    padding-bottom: 40px;
+    padding-bottom: 60px;
 }
 .project-details h3 {
     text-align: center;
